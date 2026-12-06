@@ -87,8 +87,7 @@ export const siteConfig = {
   ],
 
   hero: {
-    locationLabel: 'Nagla Laturi, Agra',
-    eyebrow: 'Yoga & Aerobics Studio',
+    eyebrow: 'Nagla Laturi, Agra · Yoga & Aerobics Studio',
     headlinePrefix: 'Move',
     headlineItalic: 'gently.',
     headlineSuffix: 'Grow stronger.',
