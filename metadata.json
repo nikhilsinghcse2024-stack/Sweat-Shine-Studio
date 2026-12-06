@@ -1,0 +1,6 @@
+{
+  "name": "Sweat and Shine Fitness Studio",
+  "description": "Calm, welcoming yoga and aerobics studio in Nagla Laturi, Agra offering structured daily sessions, fresh weekly routines, and free trial classes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
